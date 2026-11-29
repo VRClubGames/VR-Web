@@ -2,15 +2,38 @@
 
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
 
+/* *** Анимация прогрузки *** */
+
+@keyframes load {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+main, header {
+    opacity: 0;
+    animation: load 0.1s ease-out forwards;
+}
+
 * {
     font-family: inherit;
 }
+
+/* *** Выделение текста *** */
 
 ::selection {
   background: #e88dff;
   color: #f8f8f8;
   text-shadow: none;
 }
+
+/* *** Скроллбар *** */
 
 ::-webkit-scrollbar {
   width: 11px;
@@ -27,6 +50,18 @@
   border-radius: 4px;
 }
 
+/* *** Плавные якори *** */
+
+html {
+    scroll-behavior: smooth;
+}
+
+[id] {
+    scroll-margin-top: 200px;
+}
+
+/* *** Фон *** */
+
 body {
     display: flex;
     flex-direction: column;
@@ -39,7 +74,8 @@ body {
     background-size: 100%;
 }
 
-/* контейнер */
+/* *** Контейнер *** */
+
 .wrapper {
     display: flex;
     flex-direction: column;
@@ -61,6 +97,7 @@ body {
 }
 
 /* *** Навигация *** */
+
 .navigation {
     height: 81px;
 
@@ -147,6 +184,58 @@ body {
     letter-spacing: 1px;
 }
 
+/* *** Шапка *** */
+
+.header {
+    display: flex;
+    flex-direction: row;
+    padding-top: 81px;
+    margin-top: -65px;
+
+    background:
+    url(../images/general/header/header-beam.png) center / cover no-repeat,
+    url(../images/general/header/header-gradient.png) center / cover no-repeat,
+    #0E102B;
+    border-radius: 25px;
+}
+
+.header__body {
+    padding-top: 50px;
+    padding-bottom: 100px;
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 30px;
+}
+
+.header__eyebrow {
+    font-size: 14px;
+    font-weight: 600;
+    color: #DADADA;
+}
+
+.header__title {
+    line-height: 100%;
+
+    font-size: 64px;
+    font-weight: 800;
+    color: #FBFBFB;
+    text-transform: uppercase;
+}
+
+.header__title.accent {
+    color: #D099FD;
+}
+
+.header__description {
+    width: calc(100% - 7vw);
+    font-size: 20px;
+    font-weight: 600;
+    /* letter-spacing: -4%; */
+    color: #dddddd;
+}
+
 /* *** Подвал *** */
 
 .footer {
@@ -209,4 +298,37 @@ body {
 .footer__link:hover {
     color: #f3f3f3;
     filter:brightness(110%) ;
+}
+
+/* *** Типографика *** */
+
+h2 {
+    margin-top: 43px;
+    /* margin-top: 5vh; */
+    margin-bottom: 35px;
+
+    font-size: 36px;
+    font-weight: 700;
+    color: #DADADA;
+    line-height: 120%;
+}
+
+p {
+    margin-bottom: 1em;
+
+    font-size: 16px;
+    font-weight: 500;
+    color: #D2D2D2;
+}
+
+.accent {
+    color: #CBB0E0;
+}
+
+.margin {
+    margin-top: 3vh;
+    padding: 10px;
+
+    border-left: #FA879F solid 3px;
+    color: #FA879F;
 }

@@ -1,55 +1,3 @@
-/* *** Шапка *** */
-
-.header {
-    display: flex;
-    flex-direction: row;
-    padding-top: 81px;
-    margin-top: -65px;
-
-    background:
-    url(../images/general/header/header-beam.png) center / cover no-repeat,
-    url(../images/general/header/header-gradient.png) center / cover no-repeat,
-    #0E102B;
-    border-radius: 25px;
-}
-
-.header__body {
-    padding-top: 50px;
-    padding-bottom: 100px;
-    
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    gap: 30px;
-}
-
-.header__eyebrow {
-    font-size: 14px;
-    font-weight: 600;
-    color: #DADADA;
-}
-
-.header__title {
-    line-height: 100%;
-
-    font-size: 64px;
-    font-weight: 800;
-    color: #FBFBFB;
-    text-transform: uppercase;
-}
-
-.header__title.accent {
-    color: #D099FD;
-}
-
-.header__description {
-    width: calc(100% - 7vw);
-    font-size: 20px;
-    font-weight: 600;
-    /* letter-spacing: -4%; */
-    color: #dddddd;
-}
-
 /* Кнопки шапки */
 .header__links {
     margin-top: 15px;
@@ -155,6 +103,7 @@
     filter: brightness(105%);
     transform: skew(15deg);
     transition: 0.15s;
+    transition-delay: 0.07s;
     cursor: pointer;
 }
 

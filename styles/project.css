@@ -1,0 +1,80 @@
+/* *** Основной текст *** */
+.header {
+    background: #0E102B url(..//images/project/about-header-image.png) center / cover no-repeat;
+    max-height: 28vh;
+}
+
+
+/* Описание */
+.main-description {
+    margin-top: 3vh;
+    /* background-color: rgba(179, 154, 236, 0.1);
+    padding: 32px;
+    border-radius: 15px; */
+}
+
+.description-text {
+    font-size: 16px;
+    line-height: 120%;
+}
+
+/* *** Основной текст *** */
+.main-content {
+    display: flex;
+    flex-direction: row;
+    /* justify-content: space-around; */
+    gap: 10vw;
+
+    margin-top: 10vh;
+}
+
+/* навигация */
+.main-content__navigation {
+    position: sticky;
+    top: 13%;
+    
+    display: flex;
+    justify-content: center;
+    align-self: flex-start;
+    
+    min-width: 199px;
+    max-width: 222px;
+    border-top: #CA81CC 1px solid;
+    
+}
+
+.main-content__navigation-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding-top: 21px;
+}
+
+.navigation-item::before {
+    content: '---';
+    color: transparent;
+    background-image: url(../images/project/navigation-mark.png);
+    background-repeat: no-repeat;
+    background-position: 50% 55%;
+    width: 20px;
+}
+
+.navigation-item .navigation-link {
+    color: #CA81CC;
+}
+
+/* текстовая часть */
+.main-content__text {
+    max-width: 25vw;
+}
+
+/* изображения */
+.main-content__slider {
+    width: 100%;
+    margin-top: 5vh;
+    margin-bottom: 5vh;
+}
+
+.slider__image {
+    border-radius: 11px;
+}
