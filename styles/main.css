@@ -101,14 +101,13 @@
 
 .games-section__item:hover {
     filter: brightness(105%);
-    transform: skew(15deg);
+    transform: skewX(-12deg);
     transition: 0.15s;
     transition-delay: 0.07s;
     cursor: pointer;
 }
 
 .games-section__item:hover .games-section__text {
-    transform: skewX(-15deg); 
 }
 
 .runner-image {
