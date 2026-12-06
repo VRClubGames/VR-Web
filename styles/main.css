@@ -256,10 +256,15 @@
     background-image: url(../images/main/joinus/join-us-background.png);
     background-repeat: no-repeat;
     background-size: contain;
+    background-position: center;
+}
+
+.join-us__eyebrow {
+
 }
 
 .join-us__title {
-    font-size: 36px;
+    font-size: 40px;
     font-weight: 800;
     color: #E5E5E5;
 }
@@ -270,12 +275,21 @@
     color: #D099FD;
 }
 
+.join-us__buttons {
+    display: flex;
+    gap: 15px;
+}
+
 .join-us__button {
     display: flex;
     align-items: center;
+    justify-content: center;
     gap: 9px;
-    padding: 16px 65px;
-    margin-top: 5px;
+    /* padding: 16px 65px;
+    margin-top: 5px; */
+    width: 245px;
+    /* padding: 0 25px; */
+    height: 46px;
 
     border: 1px solid #D9D9D9;
     border-radius: 7px;
@@ -286,6 +300,10 @@
     background-color: #d7c9e220;
     /* border: 1px solid #D099FD; */
     transition: 0.15s;
+}
+
+.join-us__logo {
+    max-width: 24px;
 }
 
 /* *** Мобильный адаптив *** */
@@ -381,13 +399,14 @@
 
 /* адаптив секции "присоединяйтесь к нам" */
 
-@media (max-width: 1350px) {
+@media (max-width: 1250px) {
     .join-us.wrapper {
         flex-direction: column;
+        /* width: 95vw; */
     }
 
     .join-us__title {
-        font-size: 28px;
+        font-size: 26px;
         letter-spacing: 1px;
     }
 
@@ -401,6 +420,14 @@
 
     .join-us__image {
         display: none;
+    }
+
+    .join-us__buttons {
+        /* flex-direction: column; */
+    }
+
+    .join-us__button {
+        width: 220px;
     }
 
     .footer {
