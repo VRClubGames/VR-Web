@@ -78,9 +78,26 @@
 .slider__image {
     border-radius: 11px;
 }
+/* *** FULL HD *** */
+@media (max-width: 1940px) {
+
+    /* Контент */
+    .main-content__text {
+        max-width: 30vw;
+    }
+}
+
+/* *** Маленькие мониторы *** */
+@media (max-width: 1610px) {
+
+    /* Контент */
+    .main-content__text {
+        max-width: 60%;
+    }
+}
 
 /* *** Мобильный адаптив *** */
-@media (max-width: 1050px) {
+@media (max-width: 850px) {
     /* Шапка */
     .header {
         background-size: cover;
