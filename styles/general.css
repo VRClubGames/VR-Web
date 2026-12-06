@@ -220,6 +220,7 @@ body {
     line-height: 100%;
 
     font-size: 64px;
+    font-size: clamp(1.5rem, 2vw + 1rem, 3rem);
     font-weight: 800;
     color: #FBFBFB;
     text-transform: uppercase;

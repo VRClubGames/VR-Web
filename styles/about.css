@@ -1,6 +1,6 @@
 /* *** Основной текст *** */
 .header {
-    background: #0E102B url(..//images/project/about-header-image.png) center / cover no-repeat;
+    background: #0E102B url(../images/articles/about/about-header-image.png) center / cover no-repeat;
     /* max-height: 28vh; */
 }
 
@@ -53,7 +53,7 @@
 .navigation-item::before {
     content: '---';
     color: transparent;
-    background-image: url(../images/project/navigation-mark.png);
+    background-image: url(../images/articles/navigation-mark.png);
     background-repeat: no-repeat;
     background-position: 50% 55%;
     width: 20px;

@@ -3,10 +3,22 @@ const gamesData = [
     id: "runner",
     title: "Runner",
     description: `Динамичный VR-раннер. Собирайте энергию на скорости, чтобы зажечь мегаполис.`,
-    image: "images/main/games/games-runner.png",
+    video: "./images/games/videos/Runner.mp4",
+    image: "./images/games/games-runner.png",
     screenshots: [
-      "images/project/runner-screen-1.png",
-      "images/project/runner-screen-2.png"
+      "./images/games/screenshots/Runner1.png",
+      "./images/games/screenshots/Runner2.png",
+      "./images/games/screenshots/Runner3.png",
+      "./images/games/screenshots/Runner4.png",
+      "./images/games/screenshots/Runner5.png",
+      "./images/games/screenshots/Runner6.png",
+      "./images/games/screenshots/Runner7.png",
+      "./images/games/screenshots/Runner8.png",
+      "./images/games/screenshots/Runner9.png",
+      "./images/games/screenshots/Runner10.png",
+      "./images/games/screenshots/Runner11.png",
+      "./images/games/screenshots/Runner12.png",
+      "./images/games/screenshots/Runner13.png",
     ],
     article: {
       title: "За кулисами создания Runner",
@@ -38,10 +50,16 @@ const gamesData = [
     id: "finditem",
     title: "Find Item",
     description: `Медитативная VR-головоломка. Исследуйте парящие острова и ищите спрятанные предметы.`,
-    image: "images/main/games/games-finditem.png",
+    video: "./images/games/videos/FindItems.mp4",
+    image: "./images/games/games-finditem.png",
     screenshots: [
-      "images/project/finditem-screen-1.png",
-      "images/project/finditem-screen-2.png"
+      "./images/games/screenshots/FindItem1.png",
+      "./images/games/screenshots/FindItem2.png",
+      "./images/games/screenshots/FindItem3.png",
+      "./images/games/screenshots/FindItem4.png",
+      "./images/games/screenshots/FindItem5.png",
+      "./images/games/screenshots/FindItem6.png",
+      "./images/games/screenshots/FindItem7.png",
     ],
     article: {
       title: "Как создавалась игра Find Item",
@@ -73,10 +91,14 @@ const gamesData = [
     id: "hitmole",
     title: "Hit Mole",
     description: `Стремительная VR-аркада. Успевайте бить кротов двумя молотками на рекорд.`,
-    image: "images/main/games/games-hitmole.png",
+    video: "./images/games/videos/HitMole.mp4",
+    image: "./images/games/games-hitmole.png",
     screenshots: [
-      "images/project/hitmole-screen-1.png",
-      "images/project/hitmole-screen-2.png"
+      "./images/games/screenshots/HitMole1.png",
+      "./images/games/screenshots/HitMole2.png",
+      "./images/games/screenshots/HitMole3.png",
+      "./images/games/screenshots/HitMole4.png",
+      "./images/games/screenshots/HitMole5.png",
     ],
     article: {
       title: "Разработка Hit Mole",
@@ -110,10 +132,14 @@ const gamesData = [
     id: "graffiti",
     title: "Graffiti",
     description: `VR-симулятор уличного искусства. Раскрасьте промышленную роборуку и запустите конвейер.`,
-    image: "./images/main/games/games-graffiti.png",
+    video: "./images/games/videos/Graffiti.mp4",
+    image: "./images/games/games-graffiti.png",
     screenshots: [
-      "./images/project/graffiti-screen-1.png",
-      "./images/project/graffiti-screen-2.png"
+      "./images/games/screenshots/Graffiti1.png",
+      "./images/games/screenshots/Graffiti2.png",
+      "./images/games/screenshots/Graffiti3.png",
+      "./images/games/screenshots/Graffiti4.png",
+      "./images/games/screenshots/Graffiti5.png",
     ],
     article: {
       title: "История создания Graffiti",

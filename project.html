@@ -60,6 +60,7 @@
 
         <!-- Название и путь -->
         <div class="header__body">
+            <video class="video" autoplay muted loop playsinline src="./images/games/videos/Graffiti.mp4"></video>
             <span class="header__eyebrow">VR CLUB / GRAFFITI</span>
             <h1 class="header__title">о нашем <br />VR-клубе</h1>
             <p class="header__description">Обменивайтесь опытом, находите партнеров в проекты и создавайте будущее
@@ -72,27 +73,36 @@
 
 
     <!-- Содерджимое -->
-    <main class="main-content wrapper">
+    <main class="main-content">
+        
+        <!-- Слайдер со скриншотами -->
+        <div class="slider-container wrapper">
+            <button class="slider-button slider-back"><img src="./images/general/Back-Btn.png"/></button>
 
-        <nav class="main-content__navigation">
-            
-        </nav>
+            <div class="slider">
 
-        <div class="main-content__text">
+                <ul class="screenshots">
 
-            <div class="main-description">
-                <div class="description-container">
-                    <p class="description-text">
-
-                    </p>
-                </div>
+                </ul>
             </div>
 
-            <div class="article-text">
-
-            </div>
-
+            <button class="slider-button slider-next"><img src="./images/general/Next-Btn.png"/></button>
         </div>
+        
+
+        <article class="article wrapper">
+            <nav class="main-content__navigation">
+                
+            </nav>
+
+            <div class="main-content__text">
+
+                <div class="article-text">
+
+                </div>
+
+            </div>
+        </article>
     </main>
 
     <!-- Подвал -->

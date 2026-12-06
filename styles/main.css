@@ -53,6 +53,21 @@
     align-self: flex-end;
 }
 
+@media (max-width: 1050px) {
+    body {
+        background-color: red;
+    }
+    .header__image {
+        position: absolute;
+        left: 180px;
+        bottom: 2vh;
+        
+        height: 10vh;
+        z-index: -1;
+    }
+}
+
+
 /* *** Игры *** */
 
 .games-section {
@@ -78,6 +93,7 @@
     display: flex;
     /* align-items: flex-start; */
     gap: 33px;
+    justify-content: center;
 
     overflow-y: visible;
     overflow-x: scroll;
@@ -89,12 +105,12 @@
 }
 
 .games-section__item {
-    width: 63%;
-    height: 40vh;
+    width: 22%;
+    height: 30vh;
 
     border-radius: 25px;
     transform: skewX(-12deg);
-    overflow: hidden;
+    /* overflow: hidden; */
 
     transition: 0.15s;
 }
@@ -105,33 +121,6 @@
     transition: 0.15s;
     transition-delay: 0.07s;
     cursor: pointer;
-}
-
-.games-section__item:hover .games-section__text {
-}
-
-.runner-image {
-    background: 
-    linear-gradient(to bottom, rgba(0, 0, 0, 0.0) 50%, rgba(35, 27, 54, 0.85) 100%),
-    url(../images/main/games/games-runner.png) center / cover no-repeat;
-}
-
-.finditem-image {
-    background: 
-    linear-gradient(to bottom, rgba(0, 0, 0, 0.0) 50%, rgba(35, 27, 54, 0.85) 100%),
-    url(../images/main/games/games-finditem.png) center / cover no-repeat;
-}
-
-.hitemole-image {
-    background: 
-    linear-gradient(to bottom, rgba(0, 0, 0, 0.0) 50%, rgba(35, 27, 54, 0.85) 100%),
-    url(../images/main/games/games-hitmole.png) center / cover no-repeat;
-}
-
-.graffiti-image {
-    background: 
-    linear-gradient(to bottom, rgba(0, 0, 0, 0.0) 50%, rgba(35, 27, 54, 0.85) 100%),
-    url(../images/main/games/games-graffiti.png) center / cover no-repeat;
 }
 
 .games-section__image {
@@ -287,7 +276,7 @@
 
     background-image: url(../images/main/joinus/join-us-background.png);
     background-repeat: no-repeat;
-    background-size: cover;
+    background-size: contain;
 }
 
 .join-us__title {
