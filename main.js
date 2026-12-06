@@ -14,7 +14,7 @@ gamesData.forEach((game) => {
     // ссылка с id
     gameItem.href = `./project.html?id=${game.id}`;
     // название
-    gameItem.innerHTML = `<li><h3 class="games-section__text">${game.title}</h3></li>`
+    gameItem.innerHTML = `<h3 class="games-section__text">${game.title}</h3>`
 
     gamesSlider.append(gameItem);
 });

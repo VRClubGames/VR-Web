@@ -53,21 +53,6 @@
     align-self: flex-end;
 }
 
-@media (max-width: 1050px) {
-    body {
-        background-color: red;
-    }
-    .header__image {
-        position: absolute;
-        left: 180px;
-        bottom: 2vh;
-        
-        height: 10vh;
-        z-index: -1;
-    }
-}
-
-
 /* *** Игры *** */
 
 .games-section {
@@ -90,22 +75,16 @@
 }
 
 .games-section__list.game-container {
-    display: flex;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
     /* align-items: flex-start; */
     gap: 33px;
     justify-content: center;
-
-    overflow-y: visible;
-    overflow-x: scroll;
-    scroll-snap-type: x mandatory;
-}
-
-.games-section__list.game-container::-webkit-scrollbar {
-    display: none;
 }
 
 .games-section__item {
-    width: 22%;
+    /* width: 22%; */
     height: 30vh;
 
     border-radius: 25px;
@@ -307,4 +286,124 @@
     background-color: #d7c9e220;
     /* border: 1px solid #D099FD; */
     transition: 0.15s;
+}
+
+/* *** Мобильный адаптив *** */
+
+/* Адаптив - шапки */
+
+@media (max-width: 1050px) {
+    .header__image {
+        position: absolute;
+        right: 1vw;
+        bottom: 1vh;
+        
+        height: 22vh;
+    }
+
+    .header__link.header__link_news {
+        display: none;
+    }
+}
+
+/* адаптив секции с играми */
+
+@media (max-width: 1350px) {
+    .games-section {
+        padding-top: 4vh;
+        padding-bottom: 5vh;
+        gap: 5vh;
+    }
+
+    .games-section__list.game-container {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 748px) {
+    .games-section__title {
+        font-size: 26px;
+    }
+
+    .games-section__list.game-container {
+        display: grid;
+        justify-content: center;
+        grid-template-columns: 77vw;
+    }
+
+    .games-section__item:nth-of-type(2n) {
+        transform: skewX(12deg);
+    }
+
+    .games-section__item:nth-of-type(2n) .games-section__text {
+        transform: skewX(-12deg);
+    }
+}
+
+/* адаптив секции с новостями */
+
+@media (max-width: 1350px) {
+    .news-section {
+        padding-top: 0;
+        padding-bottom: 5vh;
+        gap: 5vh;
+    }
+
+    .news-section__cards.card-container {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 5vh;
+    }
+    .news-section__title {
+        font-size: 26px;
+        margin-top: 4vh;
+        margin-bottom: 0vh;
+    }
+
+    .news-section__card_main .news-card__title {
+        font-size: 26px;
+    }
+
+    .news-section__card_mini .news-card__image {
+        width: 33vw;
+        object-fit: cover;
+        border-radius: 9px;
+    }
+
+    .news-section__card_mini .news-card__title {
+        font-size: 16px;
+    }
+
+    .news-card__date {
+        font-size: 12px;
+    }
+}
+
+/* адаптив секции "присоединяйтесь к нам" */
+
+@media (max-width: 1350px) {
+    .join-us.wrapper {
+        flex-direction: column;
+    }
+
+    .join-us__title {
+        font-size: 28px;
+        letter-spacing: 1px;
+    }
+
+    .join-us__container {
+        background-size: 95%;
+    }
+
+    .join-us__description {
+        font-size: 13px;
+    }
+
+    .join-us__image {
+        display: none;
+    }
+
+    .footer {
+        margin-top: 0;
+    }
 }

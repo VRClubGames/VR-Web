@@ -26,7 +26,7 @@
                         src="./images/general/nav/navigation-logo.png" alt="логотип навигации"></a></li>
             <li class="page-links__item dropdown">
                 <a class="page-link" href="#games">игры</a>
-                <img src="./images/general/dropdown-icon.png">
+                <!-- <img src="./images/general/dropdown-icon.png"> -->
             </li>
             <li class="page-links__item"><a class="page-link" href="./about.html">о нас</a></li>
             <!-- <li class="page-links__item"><a class="page-link" href="">форма</a></li> -->
@@ -35,8 +35,11 @@
         <!-- ссылки на организации -->
         <ul class="organizations-links">
             <li class="organizations-links__item digital-laboratory">
-                <img class="digital-laboratory__icon" src="./images/general/nav/digital-laboratory-logo.png"
-                    alt="лаборатория цифровых решений">
+                <a href="https://sutd.ru/universitet/structure/departments/1619">
+                    <img class="digital-laboratory__icon" 
+                        src="./images/general/nav/digital-laboratory-logo.png"
+                        alt="лаборатория цифровых решений"/>
+                </a>
                 <a class="digital-laboratory__link" href="https://sutd.ru/universitet/structure/departments/1619"
                     target="_blank">
                     <span class="digital-laboratory__line line1">Лаборатория</span>
@@ -79,9 +82,7 @@
         <!-- Наши разработки -->
         <section class="wrapper games-section" id="games">
             <h3 class="games-section__title">Наши проекты</h3>
-            <div class="games-section__slider">
-                <ul class="games-section__list game-container">
-                </ul>
+            <div class="games-section__list game-container">
             </div>
         </section>
 
@@ -154,7 +155,7 @@
         
 
         <!-- Присоединяйтесь к нам! -->
-        <!-- <section class="join-us wrapper">
+        <section class="join-us wrapper">
             <div class="join-us__container">
                 <h3 class="join-us__title">Присоединяйтесь к нам!</h3>
                 <p class="join-us__description">
@@ -166,7 +167,7 @@
             </div>
 
             <img class="join-us__image" src="./images/main/joinus/join-us-image.png" alt="наш клуб">
-        </section> -->
+        </section>
     </main>
 
     <!-- Подвал -->
@@ -176,11 +177,11 @@
             <li class="footer__item"><a class="footer__link footer__link_main" href="">ВИАР КЛУБ</a></li>
             <li class="footer__item"><a class="footer__link" href="./about.html">О НАС</a></li>
             <!-- <li class="footer__item"><a class="footer__link" href="">ФОРМА</a></li> -->
-            <li class="footer__item"><a class="footer__link footer__link_games" href="#games">ИГРЫ<img src="./images/general/dropdown-icon.png"></a></li>
+            <li class="footer__item"><a class="footer__link footer__link_games" href="#games">ИГРЫ<!-- <img src="./images/general/dropdown-icon.png"> --></a></li>
         </ul>
 
         <!-- ссылки на остальную информацию -->
-        <!-- <ul class="footer__list footer__list_info">
+        <ul class="footer__list footer__list_info">
             <li class="footer__item footer__item_geo">
                 <a class="footer__link" href="https://2gis.ru/spb/geo/5348660212671766">
                     <img 
@@ -197,10 +198,9 @@
                 <a class="footer__link" href="https://vk.ru/club233376655"><img class="footer__image" src="./images/general/footer/footer-social-vk.png" alt="вк"></a>
                 <a class="footer__link" href="https://t.me/vrsreda"><img class="footer__image" src="./images/general/footer/footer-social-tg.png" alt="телеграм"></a>
             </li>
-        </ul> -->
+        </ul>
     </footer>
 
-    <script src="script.js"></script>
     <script src="./games-data.js"></script>
     <script src="./main.js"></script>
 </body>

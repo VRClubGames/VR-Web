@@ -334,3 +334,83 @@ p {
     border-left: #FA879F solid 3px;
     color: #FA879F;
 }
+
+/* *** FULL HD адаптив *** */
+@media (max-width: 2100px) {
+
+    .header__description {
+        max-width: 70%;
+    }
+}
+
+/* *** Мобильный адаптив *** */
+@media (max-width: 1050px) {
+    /* Шапка */
+    .header {
+        background-size: 150% 100%;
+        background-position: right center;
+    }
+
+    .header__body {
+        padding-top: 16px;
+    }
+
+    .header__title {
+        word-spacing: 100vw;
+        font-size: 36px;
+    }
+
+    .header__description {
+        font-size: 16px;
+        max-width: 75%;
+    }
+
+    /* Навигация */
+    .navigation-logo, .spbguptd__icon, .digital-laboratory__icon {
+        max-height: 24px;
+    }
+
+    .page-links {
+        gap: 20px;
+    }
+
+    .page-links__item {
+        font-size: 12px;
+    }
+
+    .organizations-links {
+        gap: 5px;
+    }
+
+    .digital-laboratory__line.line1, .digital-laboratory__line.line2, .digital-laboratory__line.line3 {
+        display: none;
+    }
+
+    /* Подвал */
+    .footer {
+        flex-direction: column;
+        gap: 2vh;
+    }
+
+    .footer__item_social .footer__link:first-of-type {
+        display: none;
+    }
+
+    .footer__list.footer__list_info {
+        justify-content: space-between;
+    }
+
+    .footer__link {
+        font-size: 14px;
+    }
+
+    .footer__item_geo .footer__link {
+        flex-direction: row-reverse;
+    }
+
+    /* Типографика */
+    h2 {
+        font-size: 32px;
+        max-width: 80%;
+    }
+}
